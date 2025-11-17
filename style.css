@@ -1,0 +1,17 @@
+*{background-color: grey;}
+*{text-align: center;}
+section{font-size: 25px; text-align: center; color: whitesmoke; font-size: 35px; }
+
+/*img{height: 400px;}*/
+#ro{border: 5px yellow ridge; border-radius:25%; background-image: url(tsunade.jpg);}
+html{color: ;}
+h1{line-height: 40px; color: whitesmoke;}
+img{border: 9px pink ridge; text-align: center;}
+/*h1{background-color}*/
+p{border: 6px #6f2dbd inset; color: whitesmoke; text-align: right;   margin: 20px; padding-left:20px; padding-right: 20px; text-align: center;}
+button{background-color: yellow; color: red;}
+*{text-transform: capitalize;}
+p{text-align: start;}
+#span{color: white;}
+*{animation: font-size: 3rem;
+      animation: slideIn 1s ease-out;}
